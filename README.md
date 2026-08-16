@@ -33,3 +33,18 @@ docker logs <service_name>
 curl <url_to_svc> 
 ```
 
+# Moonlight
+UberStrike which uses Unity does not pass through mouse input to Windows Docker. Moonlight gets rid of this issue. Install [Sunshine](https://app.lizardbyte.dev/Sunshine/) in Windows Docker and [Moonlight](https://github.com/moonlight-stream/moonlight-qt/releases) on a client.
+
+In Windows Docker, disable ctrl alt del screen: 
+```
+Set-ItemProperty `
+  -Path "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon" `
+  -Name DisableCAD `
+  -Value 1
+```
+
+On Mac, once Moonlight is running, get out of it with:
+
+Option + Command + Shift + ESC
+
